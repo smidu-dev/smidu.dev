@@ -14,11 +14,11 @@
 
 Describe what you want. Smidu plans it in milestones, writes the code, reviews it, runs the tests and merges it. You approve. Nothing else.
 
-| 278 | 14 | 4 |
+| 279 | 14 | 4 |
 | :-: | :-: | :-: |
 | pull requests merged by Smidu | stories built in one evening, 15 Nov | apps in the queue right now |
 
-<sub>Read from Supervisor and GitHub at 4 Dec 2026, 14:00 Stockholm time, when this page was last published.</sub>
+<sub>Read from Supervisor and GitHub at 4 Dec 2026, 14:15 Stockholm time, when this page was last published.</sub>
 
 ## Eight steps, two of them yours
 
