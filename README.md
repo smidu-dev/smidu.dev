@@ -18,7 +18,7 @@ Describe what you want. Smidu plans it in milestones, writes the code, reviews i
 | :-: | :-: | :-: |
 | pull requests merged by Smidu | stories built in one evening, 15 Nov | apps in the queue right now |
 
-<sub>Read from Supervisor and GitHub at 4 Dec 2026, 14:15 Stockholm time, when this page was last published.</sub>
+<sub>Read from Supervisor and GitHub at 4 Dec 2026, 14:30 Stockholm time, when this page was last published.</sub>
 
 ## Eight steps, two of them yours
 
