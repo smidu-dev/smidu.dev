@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660" role="img" aria-label="Inside a story: from idea to merged software. You approve the roadmap once and step in when a check finds a gap or something stops.">
+<title>Inside a story: from idea to merged software. You approve the roadmap once and step in when a check finds a gap or something stops.</title>
+<style>
+.sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+</style>
+<defs>
+<clipPath id="card"><rect width="960" height="660" rx="20"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="959" height="659" rx="20" fill="#0B1020" stroke="#1A2740"/>
+<g clip-path="url(#card)">
+</g>
+<defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#435B78" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text class="mono" x="48" y="56" font-size="13" letter-spacing="1.04" fill="#68B2E0">INSIDE A STORY</text>
+<text class="sans" x="48" y="98" font-size="32" font-weight="700" letter-spacing="-1.1" fill="#F2F2F2">Eight steps, one of them yours.</text>
+<rect x="48.5" y="152.5" width="104" height="39" rx="19.5" fill="#111827" stroke="#283B55"/>
+<circle cx="70" cy="172" r="4" fill="#05F2F2"/>
+<text class="mono" x="84" y="176.5" font-size="13" fill="#F2F2F2">idea</text>
+<path d="M160 172 H192" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<g>
+<rect x="200.5" y="136.5" width="209" height="71" rx="14" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="216" y="162" font-size="12" fill="#7186A1">01</text>
+<rect x="318.5" y="148.5" width="75" height="19" rx="9.5" fill="none" stroke="#283B55"/>
+<text class="mono" x="356" y="161.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#68B2E0">MACHINE</text>
+<text class="sans" x="216" y="192" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">Plan</text>
+</g>
+<path d="M418 172 H450" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<g>
+<rect x="458.5" y="136.5" width="209" height="71" rx="14" fill="#111827" stroke="#1462A6"/>
+<text class="mono" x="474" y="162" font-size="12" fill="#7186A1">02</text>
+<rect x="608.5" y="148.5" width="43" height="19" rx="9.5" fill="none" stroke="#1462A6"/>
+<text class="mono" x="630" y="161.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#FFFFFF">YOU</text>
+<text class="sans" x="474" y="192" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">Approve</text>
+</g>
+<text class="sans" x="692" y="166" font-size="15" fill="#C3CDD9"><tspan font-weight="600" fill="#F2F2F2">Once, for the whole roadmap. </tspan><tspan x="692" dy="22">Reviewed stories then become </tspan><tspan x="692" dy="20">Ready by themselves.</tspan></text>
+<path d="M563 208 V252" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<rect x="48.5" y="260.5" width="863" height="168" rx="18" fill="#0D1630" stroke="#283B55"/>
+<text class="mono" x="72" y="290" font-size="12" letter-spacing="0.96" fill="#68B2E0">EVERY STORY</text>
+<g>
+<rect x="72.5" y="304.5" width="145" height="71" rx="14" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="88" y="330" font-size="12" fill="#7186A1">03</text>
+<rect x="126.5" y="316.5" width="75" height="19" rx="9.5" fill="none" stroke="#283B55"/>
+<text class="mono" x="164" y="329.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#68B2E0">MACHINE</text>
+<text class="sans" x="88" y="360" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">Develop</text>
+</g>
+<g>
+<rect x="240.5" y="304.5" width="145" height="71" rx="14" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="256" y="330" font-size="12" fill="#7186A1">04</text>
+<rect x="294.5" y="316.5" width="75" height="19" rx="9.5" fill="none" stroke="#283B55"/>
+<text class="mono" x="332" y="329.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#68B2E0">MACHINE</text>
+<text class="sans" x="256" y="360" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">Test</text>
+</g>
+<path d="M221 340 H236" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<g>
+<rect x="408.5" y="304.5" width="145" height="71" rx="14" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="424" y="330" font-size="12" fill="#7186A1">05</text>
+<rect x="462.5" y="316.5" width="75" height="19" rx="9.5" fill="none" stroke="#283B55"/>
+<text class="mono" x="500" y="329.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#68B2E0">MACHINE</text>
+<text class="sans" x="424" y="360" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">Review</text>
+</g>
+<path d="M389 340 H404" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<g>
+<rect x="576.5" y="304.5" width="145" height="71" rx="14" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="592" y="330" font-size="12" fill="#7186A1">06</text>
+<rect x="630.5" y="316.5" width="75" height="19" rx="9.5" fill="none" stroke="#283B55"/>
+<text class="mono" x="668" y="329.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#68B2E0">MACHINE</text>
+<text class="sans" x="592" y="360" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">CI</text>
+</g>
+<path d="M557 340 H572" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<g>
+<rect x="744.5" y="304.5" width="145" height="71" rx="14" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="760" y="330" font-size="12" fill="#7186A1">07</text>
+<rect x="798.5" y="316.5" width="75" height="19" rx="9.5" fill="none" stroke="#283B55"/>
+<text class="mono" x="836" y="329.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#68B2E0">MACHINE</text>
+<text class="sans" x="760" y="360" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">Merge</text>
+</g>
+<path d="M725 340 H740" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<path d="M817 376 V392 Q817 402 807 402 H155 Q145 402 145 392 V384" stroke="#435B78" stroke-width="1.5" stroke-dasharray="4 5" fill="none" marker-end="url(#head)"/>
+<rect x="415" y="391" width="132" height="22" fill="#0D1630"/>
+<text class="mono" x="481" y="406.5" font-size="12" text-anchor="middle" fill="#7186A1">the next story</text>
+<path d="M817 428 V468" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<g>
+<rect x="702.5" y="476.5" width="209" height="71" rx="14" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="718" y="502" font-size="12" fill="#7186A1">08</text>
+<rect x="820.5" y="488.5" width="75" height="19" rx="9.5" fill="none" stroke="#283B55"/>
+<text class="mono" x="858" y="501.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#68B2E0">MACHINE</text>
+<text class="sans" x="718" y="532" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#F2F2F2">Check</text>
+</g>
+<path d="M817 548 V572" stroke="#435B78" stroke-width="1.5" fill="none" marker-end="url(#head)"/>
+<rect x="702.5" y="580.5" width="209" height="39" rx="19.5" fill="#111827" stroke="#283B55"/>
+<text class="mono" x="724" y="604.5" font-size="13" fill="#05F2F2">✓</text>
+<text class="mono" x="744" y="604.5" font-size="13" fill="#F2F2F2">merged software</text>
+<path d="M662 512 H696" stroke="#435B78" stroke-width="1.5" stroke-dasharray="4 5" fill="none"/>
+<path d="M248 428 V476" stroke="#435B78" stroke-width="1.5" stroke-dasharray="4 5" fill="none"/>
+<rect x="48.5" y="476.5" width="613" height="71" rx="14" fill="#0B1020" stroke="#435B78" stroke-dasharray="5 4"/>
+<rect x="64.5" y="490.5" width="43" height="19" rx="9.5" fill="none" stroke="#1462A6"/>
+<text class="mono" x="86" y="503.5" font-size="10" letter-spacing="0.6" text-anchor="middle" fill="#FFFFFF">YOU</text>
+<text class="sans" x="120" y="505" font-size="15" font-weight="600" fill="#F2F2F2">Step in when a check finds a gap or something stops.</text>
+<text class="sans" x="120" y="528" font-size="15" fill="#A9B4C3">Otherwise every story runs to the merge by itself.</text>
+</svg>
